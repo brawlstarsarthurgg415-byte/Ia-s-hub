@@ -1,0 +1,6 @@
+{
+  "name": "Hub de IAs",
+  "description": "Selecione e converse com diversas Inteligências Artificiais e Personas especializadas em um só lugar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
